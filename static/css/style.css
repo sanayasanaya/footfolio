@@ -1,0 +1,30 @@
+.card {
+    height: 100%;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card-img-top {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    background: #f8f9fa;
+    padding: 10px;
+}
+
+.hero-title {
+    text-align: center;
+    font-size: 48px;
+    font-weight: bold;
+    margin-top: 40px;
+}
+
+.hero-subtitle {
+    text-align: center;
+    font-size: 28px;
+    color: #555;
+    margin-bottom: 40px;
+}

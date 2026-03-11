@@ -1,0 +1,7 @@
+asgiref == 3.11.0
+pillow == 12.1.0
+django == 6.0.1
+django-crispy-forms == 2.5
+sqlparse == 0.5.5 
+tzdata == 2025.3
+pip == 24.3.1

@@ -1,0 +1,25 @@
+{% extends 'store/base.html' %}
+{% load crispy_forms_tags %}
+
+{% block title %}Checkout - FootFolio{% endblock %}
+
+{% block content %}
+<h1>Checkout</h1>
+{% if cart_items %}
+    <h3>Order Summary</h3>
+    <ul>
+        {% for item in cart_items %}
+            <li>{{ item.product.name }} - Quantity: {{ item.quantity }} - RS. {{ item.product.price }}</li>
+        {% endfor %}
+    </ul>
+    <p><strong>Total: RS. {{ total }}</strong></p>
+    
+    <form method="post">
+        {% csrf_token %}
+        {{ form|crispy }}
+        <button type="submit" class="btn btn-success">Place Order</button>
+    </form>
+{% else %}
+    <p>Your cart is empty. <a href="{% url 'home' %}">Go back to shopping</a>.</p>
+{% endif %}
+{% endblock %}
